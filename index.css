@@ -1,0 +1,380 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo{
+    flex: 1;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #555;
+}
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.col-2{
+    flex-basis: 50%;
+    min-width: 300px;
+}
+
+.col-2 img{
+    max-width: 60%;
+    display: block;
+    margin: auto;
+}
+
+.col-2 h1{
+    font-size: 50px;
+    line-height: 60px;
+    margin: 25px;
+}
+.header{
+background: radial-gradient(rgb(224, 224, 224),rgb(255, 220, 220));
+}
+.container{
+    display:flex;
+    height:100px 
+    width:80px;
+    flex-direction: row;
+    flex-wrap: wrap
+}
+.product{
+    padding:30px;
+    height:fit-content;
+    border:1 px solid rgb(0, 0, 0);
+ margin: 30px;
+}
+.product,button{
+    background-color:rgb(249, 227, 230);
+}
+.product{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.product{
+    flex-basis: 23%;   /* 4 items ek row me */
+    margin-bottom: 20px;
+}
+
+.product img{
+    width: 100%;
+}
+.categories nav {
+    display: flex;              /* side by side */
+    justify-content: center;    /* center me lane ke liye */
+    gap: 40px;                  /* space between words */
+    margin-top: 16px;
+}
+
+.categories nav a {
+    text-decoration: none;
+    font-size: 10px;            /* text bada */
+    font-weight: bold;
+    color: black;
+    padding: 10px 20px;
+}
+
+.categories nav a:hover {
+    color: red;                 /* hover effect */
+}
+
+.categories {
+    background: radial-gradient(rgb(224, 224, 224),rgb(255, 220, 220));  /* background color (change kar sakte ho) */
+    padding: 20px 0;             /* upar niche space */
+}
+
+
+.categories nav a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 20px;
+    padding: 8px 15px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.back-btn {
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.navbar {
+    background:transparent;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: pink;
+}
+
+.about-section {
+    text-align: center;
+    padding: 50px;
+}
+
+.about-section h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    background: pink;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-section {
+    text-align: center;
+    padding: 50px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 300px;
+    padding: 10px;
+}
+
+.contact-section button {
+    padding: 10px 20px;
+    background-color: pink;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-section button:hover {
+    background-color: hotpink;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f4f6f9;
+}
+
+/* ================= NAVBAR ================= */
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-container nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-container nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-container nav a:hover,
+.nav-container nav .active {
+    color: yellow;
+    transform: scale(1.1);
+}
+
+.back-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= TITLE ================= */
+
+.top-bar {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.top-bar h1 {
+    font-size: 28px;
+    color: #333;
+}
+
+/* ================= PRODUCTS ================= */
+
+.products {
+    display: flex;                /* ✅ Proper Flex Row */
+    flex-wrap: wrap;              /* ✅ Flex Wrap Working */
+    justify-content: center;
+    gap: 30px;                    /* ✅ Clean Spacing */
+    padding: 40px 60px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.product {
+    width: 250px;                 /* ✅ Equal Width */
+    height: 420px;                /* ✅ Equal Height */
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;    /* ✅ Smooth Hover */
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.price {
+    color: #ff416c;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ================= BUTTON ================= */
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff416c;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ff4b2b;
+    transform: scale(1.05);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .products {
+        padding: 20px;
+    }
+
+    .product {
+        width: 90%;
+    }
+}
+
+.top-bar h1 {
+    text-align: center;
+    margin: 20px 0;
+}

@@ -1,0 +1,159 @@
+/* ===== BODY STYLING ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe6e6, #fff5f2);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== PAGE TITLE ===== */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 32px;
+    color: #222;
+    letter-spacing: 1px;
+}
+
+/* ===== CART CONTAINER ===== */
+#cart-container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* ===== CART ITEM CARD ===== */
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+
+/* ===== PRODUCT INFO ===== */
+.cart-item h4 {
+    font-size: 20px;
+    margin: 0 0 8px 0;
+    color: #333;
+}
+
+.cart-item p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* ===== QUANTITY CONTROLS ===== */
+.cart-item div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ===== BUTTON BASE STYLE ===== */
+.cart-item button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* + and - Buttons */
+.cart-item button:nth-child(1),
+.cart-item button:nth-child(3) {
+    background: linear-gradient(45deg, #ff6b6b, #ff3b3b);
+    color: #fff;
+}
+
+.cart-item button:nth-child(1):hover,
+.cart-item button:nth-child(3):hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #ff3b3b, #e60000);
+}
+
+/* Remove Button */
+.cart-item button:last-child {
+    background: #333;
+    color: #fff;
+    margin-left: 10px;
+}
+
+.cart-item button:last-child:hover {
+    background: #000;
+    transform: scale(1.05);
+}
+
+/* ===== GRAND TOTAL ===== */
+h3 {
+    text-align: center;
+    font-size: 24px;
+    color: #111;
+    margin-top: 30px;
+}
+
+/* ===== CLEAR CART BUTTON ===== */
+div button {
+    display: block;
+    margin: 30px auto 50px auto;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #000, #444);
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+div button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(45deg, #222, #000);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== EMPTY CART MESSAGE ===== */
+#cart-container h3 {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 22px;
+    color: #777;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .cart-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    .cart-item div {
+        justify-content: flex-start;
+    }
+}

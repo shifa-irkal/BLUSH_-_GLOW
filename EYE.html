@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eye Products </title>
+</head>
+<body><body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <a href="product.html" class="back-btn">⬅ Back</a>
+
+        <h2 class="logo">BLUSH & GLOW</h2>
+
+        <nav>
+            <a href="face.html">Face</a>
+            <a href="eye.html" class="active">Eye</a>
+            <a href="lip.html">Lip</a>
+            <a href="cart.html" class="cart-link">🛒 Cart</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-title">
+    <h1></h1>
+</section>
+
+<div class="products">
+    <!-- Your products here -->
+</div>
+
+<div class="container">
+
+    <div class="top-bar">
+        <a href="product.html" class="back">⬅ Back to Home</a>
+        <h1>EYE PRODUCTS</h1>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/93/8a/98/938a9812e773a748f85fe3a38f6557b7.jpg" alt="Kajal">
+            <p>KAJAL</p>
+            <p>₹150</p>
+            <button onclick="addToCart('Kajal',150,'https://i.pinimg.com/736x/93/8a/98/938a9812e773a748f85fe3a38f6557b7.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/b4/67/d2/b467d2268d000cb186cc2e2f067ce12b.jpg" alt="Eyeliner">
+            <p>EYELINER</p>
+            <p>₹200</p>
+            <button onclick="addToCart('Eyeliner',200,'https://i.pinimg.com/736x/b4/67/d2/b467d2268d000cb186cc2e2f067ce12b.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/c6/81/56/c68156b7c29809beb6ad95c6d49176e4.jpg" alt="Mascara">
+            <p>MASCARA</p>
+            <p>₹250</p>
+            <button onclick="addToCart('Mascara',250,'https://i.pinimg.com/736x/c6/81/56/c68156b7c29809beb6ad95c6d49176e4.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/10/21/d3/1021d313af5f893710a990b0ef079497.jpg" alt="Eyeshadow Palette">
+            <p>EYESHADOW PALETTE</p>
+            <p>₹450</p>
+            <button onclick="addToCart('Eyeshadow Palette',450,'https://i.pinimg.com/1200x/10/21/d3/1021d313af5f893710a990b0ef079497.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/be/1e/ce/be1ecea32f848783e34a4dbafd62e969.jpg" alt="Eyebrow Pencil">
+            <p>EYEBROW PENCIL</p>
+            <p>₹180</p>
+            <button onclick="addToCart('Eyebrow Pencil',180,'https://i.pinimg.com/736x/be/1e/ce/be1ecea32f848783e34a4dbafd62e969.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/a7/ce/bd/a7cebddc5c6523c9e81c992e25871482.jpg" alt="Eyebrow Gel">
+            <p>EYEBROW GEL</p>
+            <p>₹220</p>
+            <button onclick="addToCart('Eyebrow Gel',220,'https://i.pinimg.com/1200x/a7/ce/bd/a7cebddc5c6523c9e81c992e25871482.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- CART SCRIPT -->
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function addToCart(name, price, image) {
+
+    price = Number(price);
+
+    let existing = cart.find(item => item.name === name);
+
+    if (existing) {
+        existing.qty = Number(existing.qty) + 1;
+    } else {
+        cart.push({
+            name: name,
+            price: price,
+            image: image,
+            qty: 1
+        });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(name + " added to cart 🛒");
+}
+</script>
+<style>
+    /* ===== GLOBAL BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fdf2f2, #ffeaea, #fff7f7);
+    background-size: 200% 200%;
+    animation: bgMove 10s ease infinite;
+}
+
+/* Animated gradient */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 15px 0;
+    z-index: 1000;
+}
+/* ===== PRODUCTS CONTAINER ===== */
+
+.products {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: row;     /* Row layout */
+    flex-wrap: wrap;         /* Wrap to next line */
+    justify-content: center; /* Center align */
+    gap: 40px;               /* Space between cards */
+}
+
+/* ===== PRODUCT CARD ===== */
+
+.product {
+    width: 250px;            /* Same width */
+    height: 420px;           /* Same height */
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+
+.product img {
+    width: 100%;
+    height: 240px;       /* Fixed height */
+    object-fit: cover;   /* Keeps image clean */
+    border-radius: 10px;
+}
+
+/* ===== TITLE ===== */
+
+.product h3 {
+    margin: 10px 0 5px 0;
+    font-size: 18px;
+}
+
+/* ===== PRICE ===== */
+
+.product p {
+    font-weight: bold;
+    color: #ff4d4d;
+    margin: 5px 0;
+}
+
+/* ===== BUTTON ===== */
+
+.product button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #ff4d4d, #ff6b6b);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255,77,77,0.4);
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    .product {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.nav-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff4d4d;
+    letter-spacing: 1px;
+}
+
+/* Nav links */
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Underline animation */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ff4d4d;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #ff4d4d;
+}
+
+/* Active page */
+nav .active {
+    color: #ff4d4d;
+}
+
+/* Back Button */
+.back-btn {
+    background: linear-gradient(45deg, #ff4d4d, #ff6b6b);
+    padding: 8px 15px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 5px 15px rgba(255,77,77,0.4);
+}
+
+/* Cart Link Special Hover */
+.cart-link {
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.cart-link:hover {
+    background: #ff4d4d;
+    color: white;
+}
+
+/* ===== PAGE TITLE ===== */
+.page-title {
+    text-align: center;
+    margin: 50px 0 30px 0;
+}
+
+.page-title h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    color: #222;
+    position: relative;
+}
+
+/* Decorative line */
+.page-title h1::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #ff4d4d;
+    display: block;
+    margin: 15px auto 0 auto;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.products {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding-bottom: 50px;
+}
+</style>
+
+</body>
+</html>

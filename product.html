@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RedStore | Ecommerce Website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="container">
+        <a href="index.html">← Back to Home</a>
+    </div>
+</div>
+
+<header class="categories">
+    <nav>
+        <a href="face.html">FACE PRODUCTS</a>
+        <a href="eye.html">EYE PRODUCTS</a>
+        <a href="lip.html">LIP PRODUCTS</a>
+        <a href="hair.html">ACCESSORIES</a>
+        <a href="cart.html">CART 🛒</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/26/2a/a4/262aa434fb8842130fd1b32377d562b7.jpg">
+        <p>FACE PRODUCTS</p>
+        <p>₹400</p>
+        <button onclick="addToCart('Face Products', 400)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/93/8a/98/938a9812e773a748f85fe3a38f6557b7.jpg">
+        <p>EYE PRODUCTS</p>
+        <p>₹350</p>
+        <button onclick="addToCart('Eye Products', 350)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/7d/db/fb/7ddbfb792ca5bf0b7e6e0afe7dd634e3.jpg">
+        <p>LIP PRODUCTS</p>
+        <p>₹300</p>
+        <button onclick="addToCart('Lip Products', 300)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/ae/62/0a/ae620a857be7e566558e8c97966064f9.jpg">
+        <p>ACCESSORIES</p>
+        <p>₹250</p>
+        <button onclick="addToCart('Accessories', 250)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/9d/1b/35/9d1b35c291a2475552841aa40879ed4b.jpg">
+        <p>PERFUMES</p>
+        <p>₹500</p>
+        <button onclick="addToCart('Perfumes', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/49/bb/87/49bb871b346446d84b85aac821adbb9a.jpg">
+        <p>BAGS</p>
+        <p>₹1500</p>
+        <button onclick="addToCart('BAGS', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/0e/fb/7d/0efb7d4003b6e1a2303a6c7f334d9ed2.jpg">
+        <p>HEELS</p>
+        <p>₹500</p>
+        <button onclick="addToCart('HEELS', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/e5/45/ff/e545ffdfc607e09351e6c663a0d9a8ad.jpg">
+        <p>WATCHES</p>
+        <p>₹3798</p>
+        <button onclick="addToCart('WATCHES', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/81/b2/e9/81b2e90dd5c86b67424ba5924a92bdbf.jpg">
+        <p>SHOES</p>
+        <p>₹2876</p>
+        <button onclick="addToCart('SHOES', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/1e/81/70/1e8170bc4120d784f40ac6c1c87e3648.jpg">
+        <p>WET WIPES</p>
+        <p>₹286</p>
+        <button onclick="addToCart('WET WIPES', 500)">Add to Cart</button>
+    </div>
+
+
+
+<div class="product">
+        <img src="https://i.pinimg.com/1200x/bf/d4/b5/bfd4b5331225389552cdc89c12987da4.jpg">
+        <p>BODY LOTION</p>
+        <p>₹1283</p>
+        <button onclick="addToCart('BODY LOTION', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/66/ca/7c/66ca7c33a1c4a08a3bd33f8e629cb940.jpg">
+        <p>SUNGLASSES</p>
+        <p>₹5348</p>
+        <button onclick="addToCart('SUNGLASSES', 500)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/eb/f5/b2/ebf5b27b8d0babf5962dc39e56c00338.jpg">
+        <p>HAIR CLUTCHES</p>
+        <p>₹432</p>
+        <button onclick="addToCart('CLUTCHES', 500)">Add to Cart</button>
+    </div>
+
+<div class="product">
+        <img src="https://i.pinimg.com/736x/5f/b2/94/5fb294c4212dfd85925920c58fa9fe21.jpg">
+        <p>PHONE CASES</p>
+        <p>₹1292</p>
+        <button onclick="addToCart('', 500)">Add to Cart</button>
+    </div>
+
+
+</div>
+
+<script>
+function addToCart(productName, price) {
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({
+        name: productName,
+        price: price
+    });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(productName + " added to cart!");
+}
+</script>
+
+</body>
+</html>

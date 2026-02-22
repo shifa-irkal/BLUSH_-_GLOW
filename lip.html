@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RedStore | Lip Products</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="nav-container">
+    <a href="product.html" class="back-btn">⬅ Back</a>
+    <h2 class="logo">BLUSH & GLOW</h2>
+    <nav>
+        <a href="face.html">Face</a>
+        <a href="eye.html">Eye</a>
+        <a href="lip.html" class="active">Lip</a>
+        <a href="cart.html" class="cart-link">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </nav>
+</div>
+
+<!-- TITLE -->
+<div class="top-bar">
+    <h1>LIP PRODUCTS</h1>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/7d/db/fb/7ddbfb792ca5bf0b7e6e0afe7dd634e3.jpg">
+        <h3>Lipstick</h3>
+        <p class="price">$15</p>
+        <button onclick="addToCart('Lipstick', 15)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/0c/82/3d/0c823d791ebe5a18618ed00be6bc6826.jpg">
+        <h3>Lip Gloss</h3>
+        <p class="price">$12</p>
+        <button onclick="addToCart('Lip Gloss', 12)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/80/66/49/8066492ff7da3917c6521d9a11efa8f0.jpg">
+        <h3>Lip Liner</h3>
+        <p class="price">$10</p>
+        <button onclick="addToCart('Lip Liner', 10)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/ea/a0/7c/eaa07cc9a05ca64e1205dce42d72323b.jpg">
+        <h3>Lip Balm</h3>
+        <p class="price">$8</p>
+        <button onclick="addToCart('Lip Balm', 8)">Add to Cart</button>
+    </div>
+
+</div>
+
+<script>
+let cartCount = 0;
+
+function addToCart(name, price) {
+    cartCount++;
+    document.getElementById("cart-count").innerText = cartCount;
+    alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>

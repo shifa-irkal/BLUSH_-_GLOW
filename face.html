@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RedStore | Ecommerce Website</title>
+</head>
+<body>
+
+<div class="container">
+
+
+    <div class="nav-container">
+    <a href="product.html" class="back-btn">⬅ Back</a>
+
+    <h2 class="logo">BLUSH & Glow</h2>
+
+    <nav>
+        <a href="face.html">Face</a>
+        <a href="eye.html" class="active">Eye</a>
+        <a href="lip.html">Lip</a>
+        <a href="cart.html" class="cart-link">🛒 Cart</a>
+    </nav>
+</div>
+    <!-- Products -->
+    <div class="products">
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/26/2a/a4/262aa434fb8842130fd1b32377d562b7.jpg">
+        <h3>FOUNDATION</h3>
+        <p>$20</p>
+        <button onclick="addToCart('FOUNDATION', 20)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/19/0a/f5/190af56c9678450c9f9179528669e382.jpg">
+        <h3>PRIMER</h3>
+        <p>$18</p>
+        <button onclick="addToCart('PRIMER', 18)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/39/bc/ad/39bcad65e1ea8c504a644179951e4e75.jpg">
+        <h3>CONCEALER</h3>
+        <p>$22</p>
+        <button onclick="addToCart('CONCEALER', 22)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/e8/68/56/e86856c843e1e80f581a3ae8826755cd.jpg">
+        <h3>COMPACT POWDER</h3>
+        <p>$16</p>
+        <button onclick="addToCart('COMPACT POWDER', 16)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/3f/52/9a/3f529ac08cee7e4c31ead39151fdb371.jpg">
+        <h3>LOOSE POWDER</h3>
+        <p>$17</p>
+        <button onclick="addToCart('LOOSE POWDER', 17)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/41/be/fa/41befa219dea55b54dcabc2c6baa4fd1.jpg">
+        <h3>BB CREAM</h3>
+        <p>$19</p>
+        <button onclick="addToCart('BB CREAM', 19)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/9e/75/db/9e75db441def9a769db3b53c0886af80.jpg">
+        <h3>CONTOUR</h3>
+        <p>$18</p>
+        <button onclick="addToCart('CONTOUR', 18)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/69/6a/88/696a88cb8d082c9ed22ff42510d8b638.jpg">
+        <h3>HIGHLIGHTER</h3>
+        <p>$23</p>
+        <button onclick="addToCart('HIGHLIGHTER', 23)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/60/10/33/601033331047d4fbfcb6e4ccb170cea7.jpg">
+        <h3>BLUSH</h3>
+        <p>$21</p>
+        <button onclick="addToCart('BLUSH', 21)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/8a/a5/93/8aa593133c24adb93a2d59b9fecf0674.jpg">
+        <h3>SETTING SPRAY</h3>
+        <p>$25</p>
+        <button onclick="addToCart('SETTING SPRAY', 25)">Add to Cart</button>
+    </div>
+<script src="script.js"></script>
+</div>
+
+
+</div>
+<style>
+    /* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: #f5eef1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #ff4d6d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.top-bar h1 {
+    margin-top: 10px;
+    color: #333;
+}
+
+.back {
+    text-decoration: none;
+    background: #ff4d6d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.back:hover {
+    background: #e63956;
+}
+
+/* ===== PRODUCTS FLEX ===== */
+.products {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product {
+    width: 220px;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* ===== TEXT ===== */
+.product h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.product p {
+    font-weight: bold;
+    color: #ff4d6d;
+}
+/* ===== NAVIGATION BAR ===== */
+.nav-container {
+    width: 100%;
+    background: linear-gradient(45deg, #ff4d6d, #ff758f);
+    padding: 15px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Back Button */
+.back-btn {
+    text-decoration: none;
+    background: white;
+    color: #ff4d6d;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #ffe6ea;
+    transform: scale(1.05);
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Nav Links */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-3px);
+}
+
+/* Active Page */
+nav a.active {
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+/* Cart Link Special Style */
+.cart-link {
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+.cart-link:hover {
+    background: #ffe6ea;
+}
+</style>
+
+</body>
+</html>

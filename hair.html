@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="nav-container">
+    <nav>
+        <a href="product.html">Home</a>
+        <a href="#" class="active"></a>
+        <a href="cart.html" class="cart-link">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </nav>
+</div>
+
+<!-- PAGE TITLE -->
+<div class="top-bar">
+    <a href="product.html" class="back-btn">⬅ Back to Home</a>
+    <center><P>ACCESSORIES</p></center>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/35/d2/9f/35d29fc0c20a36347878bf4b62b72850.jpg">
+        <h3>Earrings</h3>
+        <p class="price">$20</p>
+        <button onclick="addToCart('Earrings', 20)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/736x/d3/cb/6b/d3cb6b812cd03f0a34a22e3aa1d8ab61.jpg">
+        <h3>Bracelets</h3>
+        <p class="price">$25</p>
+        <button onclick="addToCart('Bracelets', 25)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://i.pinimg.com/1200x/5b/f7/f0/5bf7f0090101128d0ef053126828e353.jpg">
+        <h3>Rings</h3>
+        <p class="price">$15</p>
+        <button onclick="addToCart('Rings', 15)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://img.fantaskycdn.com/8d21cd94c199636a589d084ffbe8ab6d_1024x.jpeg">
+        <h3>Neck Pieces</h3>
+        <p class="price">$30</p>
+        <button onclick="addToCart('Neck Pieces', 30)">Add to Cart</button>
+    </div>
+
+</div>
+
+<script>
+let cartCount = 0;
+
+function addToCart(name, price) {
+    cartCount++;
+    document.getElementById("cart-count").innerText = cartCount;
+    alert(name + " added to cart!");
+}
+</script>
+
+</body>
+</html>
